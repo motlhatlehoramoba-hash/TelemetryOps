@@ -1,7 +1,7 @@
 # TelemetryOps
 
 TelemetryOps is a software tool that watches live data coming from machines or apps, filters out the normal background noise, and flags urgent problems right away.
-Think of it like a smart dashboard for equipment for example, tracking motor logs so a team only gets woken up when something is actually breaking (CRITICAL), instead of having to read thousands of "everything is fine" (NORMAL) messages.
+Think of it like a smart dashboard for equipment for example, tracking motor logs so a team only gets woken up when something is actually breaking `CRITICAL`, instead of having to read thousands of "everything is fine" `NORMAL` messages.
 
 ## Problem Statement
 
